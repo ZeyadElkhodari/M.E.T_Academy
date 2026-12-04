@@ -173,10 +173,6 @@ This repository is an **educational software simulation**, not a deployment-read
 - The navigation methods are classical search algorithms; the project does not implement machine learning or an AI inference service.
 - Simulation behavior should not be interpreted as real-world field performance.
 
-## 📄 License
-
-No license has been specified yet. Add a license file before redistributing the project if you want to define permissions and usage terms.
-
 ---
 
 <div align="center">
