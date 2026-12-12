@@ -1,0 +1,34 @@
+PROJECT EXPERIMENT SHEET
+
+A. Sampling and Aliasing
+- Run Sampling / Aliasing Demo.
+- Explain the Nyquist frequency fs/2.
+- Observe the difference between 12 kHz and 5 kHz sampling for the 3.5 kHz component.
+
+B. ADC Quantization
+- Load or record audio.
+- Use m = 3, then m = 8, then m = 16.
+- Record L = 2^m, Delta = (xmax-xmin)/L and the displayed RMS quantization error.
+- Explain why a lower bit depth produces a larger quantization step.
+
+C. FFT
+- Compare the time-domain waveform with the frequency-domain magnitude spectrum.
+- Identify prominent frequency components.
+
+D. Butterworth Low-Pass Filter
+- Choose an order (e.g. 2) and cutoff below Fs/2.
+- Apply the filter and compare the spectra.
+- Relate the low-pass filter to the anti-aliasing discussion in Lecture 3.
+
+E. Noise Reduction and SNR
+- Click Add Test Noise and enter 10 dB.
+- Apply Spectral Subtraction.
+- Click Calculate SNR.
+- Record SNR before, SNR after, and the difference.
+- Repeat with Moving Average and discuss its smoothing trade-off.
+
+F. LTI and Convolution
+- Open LTI & Convolution Demonstration.
+- Explain input sequence x[n], impulse response h[n], and output y[n] = x[n] * h[n].
+
+Do not invent results. Record values shown by your own MATLAB execution.
